@@ -794,6 +794,20 @@ nav button:not(.here){color:#625f5a}
  .camera .camKeys,.courses{gap:4px}
  .camera .camKey{padding:8px;font-size:12px}
 }
+/* 展台只展示灯光，手势交给页面。为两排开关和说明优先留位。 */
+.day12 .exhibit canvas{touch-action:pan-y pinch-zoom}
+@media screen and (max-width:880px){
+ main .spread.day12{grid-template-rows:auto 1fr;gap:6px;padding:10px 0 12px}
+ .day12 .stage{align-self:stretch}
+ .day12 .exhibit{height:auto;flex:1 0 164px;max-height:min(84vw,390px)}
+ .day12 .dayTools{flex:none}
+ .day12 .console{padding:10px;gap:8px;margin:3px auto}
+ .day12 .lightKey{height:40px;touch-action:manipulation}
+ .day12 .caption{margin-top:10px;line-height:1.35}
+ .day12 .daySub,.day12 .daySub+.switches,.day12 .actions{margin-top:6px}
+ .day12 .copy .switches button{font-size:13px;padding:8px 6px}
+ .day12 .copy .lead,.day12 .copy .eyebrow{margin:5px 0}
+}
 </style>
 </head>
 <body>
